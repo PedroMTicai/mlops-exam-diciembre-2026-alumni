@@ -1,5 +1,5 @@
 # Usar una imagen base de Python 3.11
-FROM python:3.12-slim
+FROM python:3.11-slim
 
 # Establecer el directorio de trabajo en el contenedor
 WORKDIR /app
