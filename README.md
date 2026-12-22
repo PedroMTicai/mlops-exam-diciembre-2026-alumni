@@ -1,5 +1,6 @@
 # Examen teórico de Ingeniería de Modelos
 
+
 **Máster en Inteligencia Artificial · Convocatoria ordinaria, diciembre de 2026**
 
 - **Tiempo para completar el examen:** 3 horas.
